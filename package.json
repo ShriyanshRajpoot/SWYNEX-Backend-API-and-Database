@@ -1,0 +1,32 @@
+{
+  "name": "swynex-backend-api-and-database",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+  "start": "node server.js",
+  "dev": "nodemon server.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShriyanshRajpoot/SWYNEX-Backend-API-and-Database.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ShriyanshRajpoot/SWYNEX-Backend-API-and-Database/issues"
+  },
+  "homepage": "https://github.com/ShriyanshRajpoot/SWYNEX-Backend-API-and-Database#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-validator": "^7.3.2",
+    "mongoose": "^9.13.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
